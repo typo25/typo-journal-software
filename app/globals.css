@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+  html {
+    background-color: #050508;
+  }
+  body {
+    background-color: #050508;
+    color: #e2e8f0;
+    font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  /* Scrollbar */
+  ::-webkit-scrollbar { width: 6px; height: 6px; }
+  ::-webkit-scrollbar-track { background: #0d0d10; }
+  ::-webkit-scrollbar-thumb { background: #2a2a35; border-radius: 3px; }
+  ::-webkit-scrollbar-thumb:hover { background: #3a3a48; }
+  /* Date inputs calendar icon color */
+  input[type="date"]::-webkit-calendar-picker-indicator,
+  input[type="time"]::-webkit-calendar-picker-indicator {
+    filter: invert(0.5);
+    cursor: pointer;
+  }
+}
+
+@layer components {
+  /* Card styles */
+  .card {
+    @apply bg-[#111116] border border-[#1a1a22] rounded-2xl;
+  }
+  .card-glow-green {
+    @apply bg-[#111116] border border-emerald-900/40 rounded-2xl shadow-[0_0_30px_rgba(16,185,129,0.08)];
+  }
+  .card-glow-red {
+    @apply bg-[#111116] border border-red-900/40 rounded-2xl shadow-[0_0_30px_rgba(239,68,68,0.08)];
+  }
+
+  /* Input */
+  .input-dark {
+    @apply bg-[#0d0d10] border border-[#1a1a22] rounded-xl px-3 py-2 text-white text-sm
+           focus:outline-none focus:border-emerald-500/60 focus:ring-1 focus:ring-emerald-500/20
+           placeholder-gray-600 transition-colors;
+  }
+  .select-dark {
+    @apply bg-[#0d0d10] border border-[#1a1a22] rounded-xl px-3 py-2 text-white text-sm
+           focus:outline-none focus:border-emerald-500/60 focus:ring-1 focus:ring-emerald-500/20 transition-colors;
+  }
+
+  /* Buttons */
+  .btn-green {
+    @apply flex items-center gap-2 px-4 py-2.5 bg-emerald-600 hover:bg-emerald-500
+           text-white rounded-xl text-sm font-semibold transition-all
+           shadow-[0_0_20px_rgba(16,185,129,0.2)] hover:shadow-[0_0_30px_rgba(16,185,129,0.35)];
+  }
+  .btn-ghost {
+    @apply px-4 py-2.5 bg-[#1a1a22] hover:bg-[#22222c] text-gray-300 hover:text-white
+           rounded-xl text-sm font-medium transition-colors border border-[#2a2a35];
+  }
+
+  /* Section heading */
+  .section-label {
+    @apply text-xs font-semibold text-gray-500 uppercase tracking-widest;
+  }
+
+  /* Glow number */
+  .glow-green {
+    @apply text-emerald-400;
+    text-shadow: 0 0 20px rgba(16,185,129,0.5);
+  }
+  .glow-red {
+    @apply text-red-400;
+    text-shadow: 0 0 20px rgba(239,68,68,0.4);
+  }
+}
+
+/* Animated gradient border on focus */
+@keyframes shimmer {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+
+/* Table row hover */
+.trade-row:hover {
+  background: rgba(255,255,255,0.02);
+}
+
+/* Green pulsing dot */
+@keyframes pulse-green {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+.pulse-green {
+  animation: pulse-green 2s ease-in-out infinite;
+}
