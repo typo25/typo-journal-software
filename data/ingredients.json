@@ -1,0 +1,2216 @@
+[
+  {
+    "name": "Red 40",
+    "aliases": [
+      "Allura Red AC",
+      "Red 40 Lake",
+      "FD&C Red No. 40",
+      "CI 16035"
+    ],
+    "category": "synthetic_dye",
+    "concern_summary": "Petroleum-derived azo dye used purely for color. Studied for a possible link to hyperactivity in children; carries a warning label in the EU.",
+    "evidence_source": "CSPI; EU regulation EC 1333/2008 warning label requirement",
+    "confidence": "moderate",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Yellow 5",
+    "aliases": [
+      "Tartrazine",
+      "FD&C Yellow No. 5",
+      "Yellow 5 Lake",
+      "CI 19140"
+    ],
+    "category": "synthetic_dye",
+    "concern_summary": "Synthetic azo dye. Linked in some studies to hyperactivity in children and can trigger reactions in aspirin-sensitive individuals.",
+    "evidence_source": "CSPI; EU regulation EC 1333/2008 warning label requirement",
+    "confidence": "moderate",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Yellow 6",
+    "aliases": [
+      "Sunset Yellow FCF",
+      "FD&C Yellow No. 6",
+      "Yellow 6 Lake",
+      "CI 15985"
+    ],
+    "category": "synthetic_dye",
+    "concern_summary": "Synthetic azo dye, purely cosmetic. Included in studies linking artificial dye mixtures to hyperactivity in children.",
+    "evidence_source": "CSPI; Southampton study (2007)",
+    "confidence": "moderate",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Blue 1",
+    "aliases": [
+      "Brilliant Blue FCF",
+      "FD&C Blue No. 1",
+      "Blue 1 Lake",
+      "CI 42090"
+    ],
+    "category": "synthetic_dye",
+    "concern_summary": "Synthetic triarylmethane dye used for color only. Generally considered lower-concern among synthetic dyes but still petroleum-derived.",
+    "evidence_source": "CSPI Food Dye Rap Sheet",
+    "confidence": "moderate",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Blue 2",
+    "aliases": [
+      "Indigotine",
+      "FD&C Blue No. 2",
+      "Blue 2 Lake",
+      "CI 73015"
+    ],
+    "category": "synthetic_dye",
+    "concern_summary": "Synthetic indigoid dye used for color. Some animal studies noted tumor findings at very high doses.",
+    "evidence_source": "CSPI Food Dye Rap Sheet",
+    "confidence": "moderate",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Red 3",
+    "aliases": [
+      "Erythrosine",
+      "FD&C Red No. 3",
+      "CI 45430"
+    ],
+    "category": "synthetic_dye",
+    "concern_summary": "Synthetic dye shown to cause thyroid tumors in animal studies; banned in cosmetics but was still allowed in food until the FDA revoked authorization in 2025.",
+    "evidence_source": "FDA Red No. 3 authorization revocation, Jan 2025",
+    "confidence": "moderate",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Green 3",
+    "aliases": [
+      "Fast Green FCF",
+      "FD&C Green No. 3",
+      "CI 42053"
+    ],
+    "category": "synthetic_dye",
+    "concern_summary": "Synthetic triarylmethane dye used rarely, mainly for color in candy and beverages.",
+    "evidence_source": "CSPI Food Dye Rap Sheet",
+    "confidence": "moderate",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Citrus Red 2",
+    "aliases": [],
+    "category": "synthetic_dye",
+    "concern_summary": "Synthetic dye used only to color orange peels; not intended for the edible portion of the fruit.",
+    "evidence_source": "FDA Color Additive Status List",
+    "confidence": "moderate",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Red 40 Lake",
+    "aliases": [
+      "Allura Red AC Lake"
+    ],
+    "category": "synthetic_dye",
+    "concern_summary": "Lake (insoluble) form of Red 40 used in coatings, cosmetics, and supplements. Same underlying petroleum-derived dye concerns as Red 40.",
+    "evidence_source": "CSPI Food Dye Rap Sheet",
+    "confidence": "moderate",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Yellow 5 Lake",
+    "aliases": [
+      "Tartrazine Lake"
+    ],
+    "category": "synthetic_dye",
+    "concern_summary": "Lake form of Yellow 5 used in supplements, cosmetics, and coatings. Carries the same hyperactivity and allergenicity concerns as Yellow 5.",
+    "evidence_source": "CSPI Food Dye Rap Sheet",
+    "confidence": "moderate",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Yellow 6 Lake",
+    "aliases": [
+      "Sunset Yellow Lake"
+    ],
+    "category": "synthetic_dye",
+    "concern_summary": "Lake form of Yellow 6, common in cosmetics and supplement coatings.",
+    "evidence_source": "CSPI Food Dye Rap Sheet",
+    "confidence": "moderate",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Blue 1 Lake",
+    "aliases": [],
+    "category": "synthetic_dye",
+    "concern_summary": "Lake form of Blue 1 used in cosmetics and supplement coatings.",
+    "evidence_source": "CSPI Food Dye Rap Sheet",
+    "confidence": "moderate",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Titanium Dioxide",
+    "aliases": [
+      "CI 77891",
+      "TiO2"
+    ],
+    "category": "synthetic_dye",
+    "concern_summary": "White pigment used for color and opacity. The EU classified it as a possible carcinogen by inhalation and banned it as a food additive in 2022; the FDA has not followed suit.",
+    "evidence_source": "EFSA 2021 re-evaluation; EU Regulation 2022/63",
+    "confidence": "moderate",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Caramel Color IV",
+    "aliases": [
+      "Caramel Color",
+      "Ammonia Sulfite Process Caramel",
+      "CI 150d"
+    ],
+    "category": "synthetic_dye",
+    "concern_summary": "Class IV caramel coloring made using ammonia, which can produce 4-methylimidazole (4-MEI), a compound flagged in animal cancer studies at high doses.",
+    "evidence_source": "California Prop 65 listing; CSPI petition to FDA",
+    "confidence": "moderate",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Carmine",
+    "aliases": [
+      "Cochineal Extract",
+      "Natural Red 4",
+      "CI 75470"
+    ],
+    "category": "synthetic_dye",
+    "concern_summary": "Red pigment derived from crushed cochineal insects. Not synthetic, but a known allergen for a small subset of people and not vegan.",
+    "evidence_source": "FDA allergen labeling requirement (2009)",
+    "confidence": "moderate",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Canola Oil",
+    "aliases": [
+      "Rapeseed Oil"
+    ],
+    "category": "seed_oil",
+    "concern_summary": "High in omega-6 linoleic acid and typically extracted with heat and hexane solvent. Whether this is meaningfully harmful is contested nutrition science, not settled fact — some research flags omega-6:omega-3 ratio concerns, other research finds no adverse effect.",
+    "evidence_source": "Contested — see AHA canola oil advisory vs. omega-6 ratio critiques (Simopoulos, 2002)",
+    "confidence": "contested",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Soybean Oil",
+    "aliases": [
+      "Vegetable Oil (soybean)"
+    ],
+    "category": "seed_oil",
+    "concern_summary": "One of the most common industrial seed oils, high in omega-6 fat. Frequently used in ultra-processed food. The health framing is contested nutrition science, not settled fact.",
+    "evidence_source": "Contested — see AHA seed oil guidance vs. omega-6 ratio critiques",
+    "confidence": "contested",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Corn Oil",
+    "aliases": [],
+    "category": "seed_oil",
+    "concern_summary": "Seed oil high in omega-6 linoleic acid, commonly used in fried and packaged foods. Health framing is contested, not settled.",
+    "evidence_source": "Contested — see omega-6:omega-3 ratio literature",
+    "confidence": "contested",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Sunflower Oil",
+    "aliases": [],
+    "category": "seed_oil",
+    "concern_summary": "Seed oil high in omega-6 fat; also produces harmful aldehydes when reused at high heat for frying. Framing as harmful in general use is contested.",
+    "evidence_source": "Contested — reheated-oil aldehyde studies (2012) vs. general use",
+    "confidence": "contested",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Cottonseed Oil",
+    "aliases": [],
+    "category": "seed_oil",
+    "concern_summary": "Seed oil from a crop not classified as food, so pesticide residue standards are looser. High in omega-6 fat. Contested nutrition science.",
+    "evidence_source": "Contested — USDA pesticide use data for cotton vs. food crops",
+    "confidence": "contested",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Safflower Oil",
+    "aliases": [],
+    "category": "seed_oil",
+    "concern_summary": "Seed oil high in omega-6 linoleic acid, chemically similar to sunflower oil. Contested nutrition science.",
+    "evidence_source": "Contested — omega-6 ratio literature",
+    "confidence": "contested",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Grapeseed Oil",
+    "aliases": [],
+    "category": "seed_oil",
+    "concern_summary": "Seed oil high in omega-6 fat, often used in \"clean\" branded products despite the same fatty-acid profile concerns raised about other seed oils.",
+    "evidence_source": "Contested — omega-6 ratio literature",
+    "confidence": "contested",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Rice Bran Oil",
+    "aliases": [],
+    "category": "seed_oil",
+    "concern_summary": "Extracted seed/bran oil with a moderate omega-6 content; less commonly flagged than canola or soybean oil but shares the same processing method.",
+    "evidence_source": "Contested — omega-6 ratio literature",
+    "confidence": "contested",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "High Fructose Corn Syrup",
+    "aliases": [
+      "HFCS",
+      "HFCS-55",
+      "Corn Syrup, High Fructose",
+      "Glucose-Fructose Syrup"
+    ],
+    "category": "hfcs",
+    "concern_summary": "Processed corn-derived sweetener linked to excess added-sugar intake. Metabolized differently than table sugar at high doses, with some research tying it to increased fat storage.",
+    "evidence_source": "CDC added sugar guidance; Bray et al., American Journal of Clinical Nutrition (2004)",
+    "confidence": "moderate",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Corn Syrup",
+    "aliases": [],
+    "category": "hfcs",
+    "concern_summary": "Glucose syrup derived from corn starch; contributes to added sugar load though it lacks the fructose spike of HFCS.",
+    "evidence_source": "CDC added sugar guidance",
+    "confidence": "moderate",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Crystalline Fructose",
+    "aliases": [],
+    "category": "hfcs",
+    "concern_summary": "Concentrated fructose derived from corn or other starches, used as a sweetener. Shares the same fructose-metabolism concerns raised about HFCS.",
+    "evidence_source": "Bray et al., American Journal of Clinical Nutrition (2004)",
+    "confidence": "moderate",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Aspartame",
+    "aliases": [
+      "NutraSweet",
+      "Equal",
+      "E951"
+    ],
+    "category": "artificial_sweetener",
+    "concern_summary": "Artificial sweetener classified by IARC as \"possibly carcinogenic to humans\" in 2023, while WHO/FAO and FDA maintain existing intake limits are safe. Evidence quality is debated.",
+    "evidence_source": "IARC Monograph (2023); WHO/FAO JECFA joint statement (2023)",
+    "confidence": "moderate",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Sucralose",
+    "aliases": [
+      "Splenda",
+      "E955"
+    ],
+    "category": "artificial_sweetener",
+    "concern_summary": "Artificial sweetener. Some newer research suggests it may affect gut microbiota and, when heated, can form compounds of concern; regulatory bodies still classify it as safe at approved doses.",
+    "evidence_source": "North Carolina State University sucralose-6-acetate study (2023); FDA safety review",
+    "confidence": "moderate",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Acesulfame Potassium",
+    "aliases": [
+      "Acesulfame K",
+      "Ace-K",
+      "E950"
+    ],
+    "category": "artificial_sweetener",
+    "concern_summary": "Artificial sweetener often used in combination with other sweeteners to mask aftertaste. Long-term human data is more limited than for older sweeteners.",
+    "evidence_source": "EFSA re-evaluation opinion (2000, pending update)",
+    "confidence": "moderate",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Saccharin",
+    "aliases": [
+      "E954"
+    ],
+    "category": "artificial_sweetener",
+    "concern_summary": "One of the oldest artificial sweeteners. Early animal studies linked it to bladder tumors in rats; later research did not confirm the same risk in humans and it was removed from the US carcinogen list in 2000.",
+    "evidence_source": "National Toxicology Program delisting (2000)",
+    "confidence": "moderate",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Neotame",
+    "aliases": [
+      "E961"
+    ],
+    "category": "artificial_sweetener",
+    "concern_summary": "Artificial sweetener chemically related to aspartame but used in much smaller quantities; less long-term human data exists.",
+    "evidence_source": "FDA food additive approval (2002)",
+    "confidence": "moderate",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Advantame",
+    "aliases": [],
+    "category": "artificial_sweetener",
+    "concern_summary": "Artificial sweetener, chemically related to aspartame, approved for very low-dose use. Limited independent long-term data.",
+    "evidence_source": "FDA food additive approval (2014)",
+    "confidence": "moderate",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Sodium Cyclamate",
+    "aliases": [
+      "Cyclamate"
+    ],
+    "category": "artificial_sweetener",
+    "concern_summary": "Artificial sweetener banned in the US since 1970 over bladder cancer concerns in animal studies, though still permitted in some countries.",
+    "evidence_source": "FDA cyclamate ban (1970)",
+    "confidence": "moderate",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "BHA",
+    "aliases": [
+      "Butylated Hydroxyanisole",
+      "E320"
+    ],
+    "category": "preservative",
+    "concern_summary": "Synthetic antioxidant preservative. Listed by the US National Toxicology Program as \"reasonably anticipated to be a human carcinogen\" based on animal studies.",
+    "evidence_source": "National Toxicology Program Report on Carcinogens",
+    "confidence": "moderate",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "BHT",
+    "aliases": [
+      "Butylated Hydroxytoluene",
+      "E321"
+    ],
+    "category": "preservative",
+    "concern_summary": "Synthetic antioxidant preservative structurally related to BHA. Animal studies show mixed results; some research raises concern at high doses.",
+    "evidence_source": "National Toxicology Program review; EFSA re-evaluation (2012)",
+    "confidence": "moderate",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Sodium Benzoate",
+    "aliases": [
+      "E211"
+    ],
+    "category": "preservative",
+    "concern_summary": "Common preservative that can form benzene, a known carcinogen, when combined with ascorbic acid (vitamin C) and exposed to heat or light.",
+    "evidence_source": "FDA benzene-in-beverages study (2006); WHO benzene guidance",
+    "confidence": "moderate",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Potassium Sorbate",
+    "aliases": [
+      "E202"
+    ],
+    "category": "preservative",
+    "concern_summary": "Widely used mold and yeast inhibitor. Generally regarded as one of the milder preservatives, though it can cause skin or eye irritation in sensitive individuals.",
+    "evidence_source": "FDA GRAS notice; CIR cosmetic ingredient review",
+    "confidence": "moderate",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Sodium Nitrite",
+    "aliases": [
+      "E250"
+    ],
+    "category": "preservative",
+    "concern_summary": "Curing agent used in processed meats that can form nitrosamines, compounds classified by IARC as probable human carcinogens, especially when meat is cooked at high heat.",
+    "evidence_source": "IARC Monograph on processed meat (2015)",
+    "confidence": "moderate",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Sodium Nitrate",
+    "aliases": [
+      "E251"
+    ],
+    "category": "preservative",
+    "concern_summary": "Curing agent, precursor to sodium nitrite, used in processed and cured meats. Shares the same nitrosamine-formation concern.",
+    "evidence_source": "IARC Monograph on processed meat (2015)",
+    "confidence": "moderate",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Propylparaben",
+    "aliases": [
+      "E216"
+    ],
+    "category": "preservative",
+    "concern_summary": "Preservative in the paraben family. Some studies show weak estrogen-mimicking activity in vitro; the EU restricted its use in leave-on cosmetics for children under three.",
+    "evidence_source": "EU SCCS opinion on parabens (2013)",
+    "confidence": "moderate",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Methylparaben",
+    "aliases": [
+      "E218"
+    ],
+    "category": "preservative",
+    "concern_summary": "Common cosmetic and food preservative in the paraben family. Considered one of the lowest-risk parabens by regulatory reviews, but still shows mild estrogenic activity in lab studies.",
+    "evidence_source": "EU SCCS opinion on parabens (2013)",
+    "confidence": "moderate",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Butylparaben",
+    "aliases": [],
+    "category": "preservative",
+    "concern_summary": "Preservative in the paraben family with stronger estrogenic activity in lab studies than methyl- or ethylparaben.",
+    "evidence_source": "EU SCCS opinion on parabens (2013)",
+    "confidence": "moderate",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Sulfur Dioxide",
+    "aliases": [
+      "E220"
+    ],
+    "category": "preservative",
+    "concern_summary": "Preservative used in dried fruit and wine to prevent browning. Known to trigger asthma and allergic reactions in sensitive individuals.",
+    "evidence_source": "FDA sulfite allergen labeling requirement",
+    "confidence": "moderate",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Sodium Sulfite",
+    "aliases": [
+      "E221"
+    ],
+    "category": "preservative",
+    "concern_summary": "Sulfite preservative; shares the same asthma-trigger and allergy concerns as sulfur dioxide.",
+    "evidence_source": "FDA sulfite allergen labeling requirement",
+    "confidence": "moderate",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Sodium Bisulfite",
+    "aliases": [
+      "E222"
+    ],
+    "category": "preservative",
+    "concern_summary": "Sulfite preservative used to prevent discoloration; can trigger reactions in sulfite-sensitive individuals.",
+    "evidence_source": "FDA sulfite allergen labeling requirement",
+    "confidence": "moderate",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Sodium Metabisulfite",
+    "aliases": [
+      "E223"
+    ],
+    "category": "preservative",
+    "concern_summary": "Sulfite preservative used in wine, dried fruit, and some processed foods; same allergy and asthma-trigger profile as other sulfites.",
+    "evidence_source": "FDA sulfite allergen labeling requirement",
+    "confidence": "moderate",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Potassium Bromate",
+    "aliases": [],
+    "category": "preservative",
+    "concern_summary": "Flour \"improver\" banned in the EU, UK, Canada, and other countries as a possible carcinogen based on animal studies; still permitted in the US in most states.",
+    "evidence_source": "IARC Group 2B classification; California Prop 65 listing",
+    "confidence": "moderate",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Propyl Gallate",
+    "aliases": [
+      "E310"
+    ],
+    "category": "preservative",
+    "concern_summary": "Antioxidant preservative sometimes used alongside BHA/BHT. Some animal studies suggest endocrine activity at high doses.",
+    "evidence_source": "National Toxicology Program review",
+    "confidence": "moderate",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "TBHQ",
+    "aliases": [
+      "Tertiary Butylhydroquinone",
+      "E319"
+    ],
+    "category": "preservative",
+    "concern_summary": "Synthetic antioxidant preservative derived from petroleum. Generally recognized as safe at approved levels, though animal studies at very high doses have shown effects on the immune system.",
+    "evidence_source": "FDA GRAS status; EFSA re-evaluation (2004)",
+    "confidence": "moderate",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Calcium Propionate",
+    "aliases": [
+      "E282"
+    ],
+    "category": "preservative",
+    "concern_summary": "Common mold-inhibiting preservative in packaged bread. Some parent-reported observational data has linked it to behavioral changes in children, though controlled evidence is limited.",
+    "evidence_source": "Dohan et al. observational study (2004); FDA GRAS status",
+    "confidence": "moderate",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Sodium Metasilicate",
+    "aliases": [],
+    "category": "preservative",
+    "concern_summary": "Preservative and pH-adjusting agent used in some processed foods; limited independent long-term safety data.",
+    "evidence_source": "FDA food additive status list",
+    "confidence": "moderate",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "EDTA",
+    "aliases": [
+      "Disodium EDTA",
+      "Calcium Disodium EDTA"
+    ],
+    "category": "preservative",
+    "concern_summary": "Chelating preservative that binds trace metals to prevent spoilage and color change. Considered low risk at approved food-use levels.",
+    "evidence_source": "FDA GRAS status",
+    "confidence": "moderate",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Formaldehyde-releasing preservatives",
+    "aliases": [
+      "Diazolidinyl Urea",
+      "Imidazolidinyl Urea",
+      "DMDM Hydantoin",
+      "Quaternium-15"
+    ],
+    "category": "preservative",
+    "concern_summary": "Preservatives that slowly release small amounts of formaldehyde, a known human carcinogen, to inhibit bacterial growth in cosmetics.",
+    "evidence_source": "IARC formaldehyde classification; EU cosmetics regulation labeling requirement",
+    "confidence": "moderate",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Partially Hydrogenated Oil",
+    "aliases": [
+      "Partially Hydrogenated Vegetable Oil",
+      "Partially Hydrogenated Soybean Oil"
+    ],
+    "category": "trans_fat",
+    "concern_summary": "Primary dietary source of artificial trans fat, which raises LDL cholesterol and lowers HDL cholesterol. The FDA revoked its GRAS status in 2018 for this reason.",
+    "evidence_source": "FDA final determination on partially hydrogenated oils (2015/2018)",
+    "confidence": "high",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Hydrogenated Vegetable Oil",
+    "aliases": [],
+    "category": "trans_fat",
+    "concern_summary": "May contain trans fat depending on the degree of hydrogenation; fully hydrogenated oils contain little to no trans fat but partial hydrogenation does.",
+    "evidence_source": "FDA final determination on partially hydrogenated oils (2015/2018)",
+    "confidence": "high",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Shortening",
+    "aliases": [
+      "Vegetable Shortening"
+    ],
+    "category": "trans_fat",
+    "concern_summary": "Historically made via partial hydrogenation and a major dietary trans fat source; many modern shortenings have reformulated to remove trans fat, so labels should be checked.",
+    "evidence_source": "FDA final determination on partially hydrogenated oils (2015/2018)",
+    "confidence": "high",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Margarine (hydrogenated)",
+    "aliases": [
+      "Hydrogenated Margarine"
+    ],
+    "category": "trans_fat",
+    "concern_summary": "Older-style stick margarines made via partial hydrogenation contain trans fat; many modern tub margarines have been reformulated.",
+    "evidence_source": "FDA final determination on partially hydrogenated oils (2015/2018)",
+    "confidence": "high",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Interesterified Fat",
+    "aliases": [],
+    "category": "trans_fat",
+    "concern_summary": "A trans-fat-free alternative to hydrogenated oil, but early research on its metabolic effects (blood sugar, insulin response) is still limited and mixed.",
+    "evidence_source": "Contested — small human trials, e.g. Sundram et al. (2007)",
+    "confidence": "high",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Vegetable Oil (partially hydrogenated)",
+    "aliases": [],
+    "category": "trans_fat",
+    "concern_summary": "Generic label term that can indicate partially hydrogenated oil is present, meaning artificial trans fat.",
+    "evidence_source": "FDA final determination on partially hydrogenated oils (2015/2018)",
+    "confidence": "high",
+    "default_tier": "avoid_eligible"
+  },
+  {
+    "name": "Maltodextrin",
+    "aliases": [],
+    "category": "processing_marker",
+    "concern_summary": "Highly processed starch-derived filler with a glycemic index higher than table sugar in some studies. Often used as a primary filler in \"healthy\" branded products.",
+    "evidence_source": "Wu et al. glycemic index comparison (2010)",
+    "confidence": "moderate",
+    "default_tier": "watch"
+  },
+  {
+    "name": "Dextrose",
+    "aliases": [
+      "Glucose"
+    ],
+    "category": "processing_marker",
+    "concern_summary": "Simple sugar, chemically identical to blood glucose, used as a cheap sweetener and filler. Contributes directly to added sugar intake.",
+    "evidence_source": "CDC added sugar guidance",
+    "confidence": "moderate",
+    "default_tier": "watch"
+  },
+  {
+    "name": "Cane Sugar",
+    "aliases": [
+      "Sucrose",
+      "Sugar"
+    ],
+    "category": "processing_marker",
+    "concern_summary": "Added sugar. Not a \"clean\" alternative to other sweeteners nutritionally, though less processed than HFCS.",
+    "evidence_source": "CDC added sugar guidance",
+    "confidence": "high",
+    "default_tier": "watch"
+  },
+  {
+    "name": "Brown Rice Syrup",
+    "aliases": [],
+    "category": "processing_marker",
+    "concern_summary": "Concentrated glucose syrup used as a \"natural\" sweetener; contributes to added sugar load like any other syrup despite health-food branding.",
+    "evidence_source": "CDC added sugar guidance",
+    "confidence": "moderate",
+    "default_tier": "watch"
+  },
+  {
+    "name": "Agave Syrup",
+    "aliases": [
+      "Agave Nectar"
+    ],
+    "category": "processing_marker",
+    "concern_summary": "Sweetener marketed as natural but very high in fructose (often 70-90%), more concentrated than HFCS.",
+    "evidence_source": "USDA nutrient database fructose content comparison",
+    "confidence": "moderate",
+    "default_tier": "watch"
+  },
+  {
+    "name": "Modified Corn Starch",
+    "aliases": [
+      "Modified Food Starch"
+    ],
+    "category": "processing_marker",
+    "concern_summary": "Chemically or physically altered starch used as a thickener/stabilizer. Generally recognized as safe, but signals a higher degree of processing.",
+    "evidence_source": "FDA GRAS status",
+    "confidence": "low",
+    "default_tier": "watch"
+  },
+  {
+    "name": "Carrageenan",
+    "aliases": [
+      "E407"
+    ],
+    "category": "processing_marker",
+    "concern_summary": "Seaweed-derived thickener. Food-grade carrageenan is FDA-approved, but some animal studies on degraded carrageenan have raised gut-inflammation concerns that remain debated for the food-grade form.",
+    "evidence_source": "Tobacman review (2001); JECFA safety re-affirmation (2018)",
+    "confidence": "contested",
+    "default_tier": "watch"
+  },
+  {
+    "name": "Polysorbate 80",
+    "aliases": [
+      "E433"
+    ],
+    "category": "processing_marker",
+    "concern_summary": "Emulsifier used in food and cosmetics. Some mouse studies link it to altered gut bacteria and increased inflammation markers at high doses; human evidence is limited.",
+    "evidence_source": "Chassaing et al., Nature (2015)",
+    "confidence": "contested",
+    "default_tier": "watch"
+  },
+  {
+    "name": "Sodium Phosphate",
+    "aliases": [
+      "E339"
+    ],
+    "category": "processing_marker",
+    "concern_summary": "Additive used for texture and shelf life. High cumulative phosphate additive intake has been associated with cardiovascular risk markers in some population studies.",
+    "evidence_source": "Chang et al., Journal of the American Society of Nephrology (2014)",
+    "confidence": "moderate",
+    "default_tier": "watch"
+  },
+  {
+    "name": "Monosodium Phosphate",
+    "aliases": [],
+    "category": "processing_marker",
+    "concern_summary": "Phosphate additive used for texture and pH control; contributes to overall additive phosphate load.",
+    "evidence_source": "Chang et al., Journal of the American Society of Nephrology (2014)",
+    "confidence": "moderate",
+    "default_tier": "watch"
+  },
+  {
+    "name": "Autolyzed Yeast Extract",
+    "aliases": [],
+    "category": "processing_marker",
+    "concern_summary": "Contains naturally occurring free glutamate, similar to MSG, but is not required to be labeled as MSG. Considered by most modern research to be a low-risk flavor enhancer.",
+    "evidence_source": "FDA MSG safety statement",
+    "confidence": "low",
+    "default_tier": "watch"
+  },
+  {
+    "name": "Hydrolyzed Vegetable Protein",
+    "aliases": [
+      "Hydrolyzed Soy Protein"
+    ],
+    "category": "processing_marker",
+    "concern_summary": "Processed flavor enhancer that contains free glutamate similar to MSG; also a common source of hidden sodium.",
+    "evidence_source": "FDA MSG safety statement",
+    "confidence": "low",
+    "default_tier": "watch"
+  },
+  {
+    "name": "Sodium Caseinate",
+    "aliases": [],
+    "category": "processing_marker",
+    "concern_summary": "Milk-derived protein additive used for texture; a common source of hidden dairy in \"non-dairy\" labeled products.",
+    "evidence_source": "FDA allergen labeling — milk derivatives",
+    "confidence": "low",
+    "default_tier": "watch"
+  },
+  {
+    "name": "Xanthan Gum",
+    "aliases": [
+      "E415"
+    ],
+    "category": "processing_marker",
+    "concern_summary": "Fermentation-derived thickener widely used in gluten-free products; generally well tolerated but can cause digestive upset in large amounts for some people.",
+    "evidence_source": "FDA GRAS status",
+    "confidence": "low",
+    "default_tier": "watch"
+  },
+  {
+    "name": "Guar Gum",
+    "aliases": [
+      "E412"
+    ],
+    "category": "processing_marker",
+    "concern_summary": "Plant-derived thickener; generally well tolerated, though very high intakes have been associated with digestive discomfort.",
+    "evidence_source": "FDA GRAS status",
+    "confidence": "low",
+    "default_tier": "watch"
+  },
+  {
+    "name": "Propylene Glycol",
+    "aliases": [
+      "E1520"
+    ],
+    "category": "processing_marker",
+    "concern_summary": "Humectant and solvent used in food and cosmetics. Generally recognized as safe at typical use levels, though it can be a skin irritant for sensitive individuals in concentrated cosmetic formulas.",
+    "evidence_source": "FDA GRAS status; CIR cosmetic ingredient review",
+    "confidence": "low",
+    "default_tier": "watch"
+  },
+  {
+    "name": "Sodium Lauryl Sulfate",
+    "aliases": [
+      "SLS"
+    ],
+    "category": "processing_marker",
+    "concern_summary": "Foaming surfactant common in shampoos, toothpaste, and cleansers. Can strip natural oils and irritate skin or eyes with repeated use, especially at higher concentrations.",
+    "evidence_source": "CIR cosmetic ingredient review",
+    "confidence": "moderate",
+    "default_tier": "watch"
+  },
+  {
+    "name": "Sodium Laureth Sulfate",
+    "aliases": [
+      "SLES"
+    ],
+    "category": "processing_marker",
+    "concern_summary": "Milder alternative to SLS, but manufacturing can leave trace amounts of 1,4-dioxane, a possible carcinogen, unless purified.",
+    "evidence_source": "FDA 1,4-dioxane testing guidance",
+    "confidence": "moderate",
+    "default_tier": "watch"
+  },
+  {
+    "name": "Talc",
+    "aliases": [],
+    "category": "processing_marker",
+    "concern_summary": "Mineral powder used in cosmetics for texture. Cosmetic-grade talc is asbestos-tested and regulated, but the topic has drawn litigation over historical contamination concerns.",
+    "evidence_source": "FDA talc testing results (2022); ongoing litigation coverage",
+    "confidence": "contested",
+    "default_tier": "watch"
+  },
+  {
+    "name": "Chemical Sunscreen Filters (Oxybenzone)",
+    "aliases": [
+      "Oxybenzone",
+      "Benzophenone-3"
+    ],
+    "category": "processing_marker",
+    "concern_summary": "UV filter with some evidence of hormone-mimicking activity in animal studies and coral reef toxicity; several jurisdictions have restricted its use in reef areas.",
+    "evidence_source": "Hawaii oxybenzone ban (2021); NIH endocrine activity review",
+    "confidence": "moderate",
+    "default_tier": "watch"
+  },
+  {
+    "name": "Natural Flavor",
+    "aliases": [
+      "Natural Flavoring"
+    ],
+    "category": "fyi",
+    "concern_summary": "Legal catch-all term for flavor compounds derived from natural sources; the exact composition is proprietary and not required to be disclosed further.",
+    "evidence_source": "FDA 21 CFR 101.22 definition",
+    "confidence": "low",
+    "default_tier": "fyi"
+  },
+  {
+    "name": "Artificial Flavor",
+    "aliases": [
+      "Artificial Flavoring"
+    ],
+    "category": "fyi",
+    "concern_summary": "Legal catch-all term for lab-synthesized flavor compounds; chemically can be identical to some natural-flavor molecules, just made differently.",
+    "evidence_source": "FDA 21 CFR 101.22 definition",
+    "confidence": "low",
+    "default_tier": "fyi"
+  },
+  {
+    "name": "Monosodium Glutamate",
+    "aliases": [
+      "MSG",
+      "E621"
+    ],
+    "category": "fyi",
+    "concern_summary": "Flavor enhancer with a long history of \"Chinese Restaurant Syndrome\" claims that have been largely debunked in controlled studies; FDA and most food scientists classify it as safe.",
+    "evidence_source": "FDA MSG safety statement; Freeman review, Journal of the American Dietetic Association (2006)",
+    "confidence": "low",
+    "default_tier": "fyi"
+  },
+  {
+    "name": "Citric Acid",
+    "aliases": [
+      "E330"
+    ],
+    "category": "fyi",
+    "concern_summary": "Common acidulant, most often produced industrially via fermentation rather than extracted from citrus. Widely regarded as safe.",
+    "evidence_source": "FDA GRAS status",
+    "confidence": "low",
+    "default_tier": "fyi"
+  },
+  {
+    "name": "Ascorbic Acid",
+    "aliases": [
+      "Vitamin C",
+      "E300"
+    ],
+    "category": "fyi",
+    "concern_summary": "Vitamin C, used both as a nutrient and as an antioxidant preservative. Well established as safe and beneficial at normal intake levels.",
+    "evidence_source": "NIH Office of Dietary Supplements fact sheet",
+    "confidence": "high",
+    "default_tier": "fyi"
+  },
+  {
+    "name": "Lecithin",
+    "aliases": [
+      "Soy Lecithin",
+      "Sunflower Lecithin",
+      "E322"
+    ],
+    "category": "fyi",
+    "concern_summary": "Naturally derived emulsifier from soy, sunflower, or egg. Generally recognized as safe and often a lower-processing alternative to synthetic emulsifiers.",
+    "evidence_source": "FDA GRAS status",
+    "confidence": "low",
+    "default_tier": "fyi"
+  },
+  {
+    "name": "Yeast Extract",
+    "aliases": [],
+    "category": "fyi",
+    "concern_summary": "Flavor enhancer made from cultured yeast; contains naturally occurring glutamate, similar in effect to MSG.",
+    "evidence_source": "FDA MSG safety statement",
+    "confidence": "low",
+    "default_tier": "fyi"
+  },
+  {
+    "name": "Silicon Dioxide",
+    "aliases": [
+      "E551"
+    ],
+    "category": "fyi",
+    "concern_summary": "Anti-caking agent made from silica; generally recognized as safe and passes through the body largely unabsorbed.",
+    "evidence_source": "FDA GRAS status",
+    "confidence": "low",
+    "default_tier": "fyi"
+  },
+  {
+    "name": "Calcium Silicate",
+    "aliases": [],
+    "category": "fyi",
+    "concern_summary": "Anti-caking agent used in powdered products; considered low risk.",
+    "evidence_source": "FDA GRAS status",
+    "confidence": "low",
+    "default_tier": "fyi"
+  },
+  {
+    "name": "Mono- and Diglycerides",
+    "aliases": [],
+    "category": "fyi",
+    "concern_summary": "Common emulsifiers derived from fats; usually made from vegetable oil but can occasionally be sourced from animal fat, worth noting for dietary restrictions.",
+    "evidence_source": "FDA GRAS status",
+    "confidence": "low",
+    "default_tier": "fyi"
+  },
+  {
+    "name": "Vanillin",
+    "aliases": [
+      "Artificial Vanilla Flavor"
+    ],
+    "category": "fyi",
+    "concern_summary": "Lab-synthesized version of the primary flavor compound in vanilla; chemically nearly identical to the natural compound, just cheaper.",
+    "evidence_source": "FDA 21 CFR 101.22 definition",
+    "confidence": "low",
+    "default_tier": "fyi"
+  },
+  {
+    "name": "Caffeine",
+    "aliases": [],
+    "category": "fyi",
+    "concern_summary": "Naturally occurring stimulant found in coffee, tea, and added to some supplements and beverages. Safe for most adults in moderate amounts; can affect sleep and heart rate at high doses.",
+    "evidence_source": "FDA caffeine guidance",
+    "confidence": "high",
+    "default_tier": "fyi"
+  },
+  {
+    "name": "Fragrance",
+    "aliases": [
+      "Parfum"
+    ],
+    "category": "fyi",
+    "concern_summary": "Legal catch-all term for scent-related compounds in cosmetics; like natural/artificial flavor, the exact mixture is proprietary and not required to be disclosed.",
+    "evidence_source": "FDA cosmetic labeling regulation",
+    "confidence": "low",
+    "default_tier": "fyi"
+  },
+  {
+    "name": "Alcohol Denat.",
+    "aliases": [
+      "Denatured Alcohol"
+    ],
+    "category": "fyi",
+    "concern_summary": "Drying agent and solvent common in cosmetics; can be irritating for very dry or sensitive skin in high concentrations but is not inherently harmful.",
+    "evidence_source": "CIR cosmetic ingredient review",
+    "confidence": "low",
+    "default_tier": "fyi"
+  },
+  {
+    "name": "Phenoxyethanol",
+    "aliases": [],
+    "category": "fyi",
+    "concern_summary": "Widely used cosmetic preservative alternative to parabens; considered safe at the approved concentration (up to 1%) by EU regulators.",
+    "evidence_source": "EU SCCS opinion on phenoxyethanol (2016)",
+    "confidence": "low",
+    "default_tier": "fyi"
+  },
+  {
+    "name": "Apple",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Banana",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Blueberry",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Strawberry",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Raspberry",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Orange",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Spinach",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Kale",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Broccoli",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Carrot",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Sweet Potato",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Potato",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Tomato",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Cucumber",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Bell Pepper",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Onion",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Garlic",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Avocado",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Lemon",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Lime",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Chicken Breast",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Salmon",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Tuna",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Eggs",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Whole Milk",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Greek Yogurt",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Plain Yogurt",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Cheddar Cheese",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Mozzarella Cheese",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Almonds",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Walnuts",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Cashews",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Peanuts",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Chia Seeds",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Flax Seeds",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Oats",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Quinoa",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Brown Rice",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "White Rice",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Black Beans",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Chickpeas",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Lentils",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Whole Wheat Flour",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Extra Virgin Olive Oil",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Coconut Oil",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Butter",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Honey",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Maple Syrup",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Sea Salt",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Water",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Sparkling Water",
+    "aliases": [],
+    "category": "whole_food",
+    "concern_summary": "Minimally processed whole food with an established, well-understood nutrition profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Vitamin A",
+    "aliases": [
+      "Retinol",
+      "Beta-Carotene"
+    ],
+    "category": "vitamin_mineral",
+    "concern_summary": "Essential nutrient or well-studied supplement ingredient with an established safety profile at typical supplemental doses.",
+    "evidence_source": "NIH Office of Dietary Supplements fact sheets",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Vitamin D",
+    "aliases": [
+      "Vitamin D3",
+      "Cholecalciferol",
+      "Vitamin D2",
+      "Ergocalciferol"
+    ],
+    "category": "vitamin_mineral",
+    "concern_summary": "Essential nutrient or well-studied supplement ingredient with an established safety profile at typical supplemental doses.",
+    "evidence_source": "NIH Office of Dietary Supplements fact sheets",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Vitamin E",
+    "aliases": [
+      "Tocopherol",
+      "Mixed Tocopherols"
+    ],
+    "category": "vitamin_mineral",
+    "concern_summary": "Essential nutrient or well-studied supplement ingredient with an established safety profile at typical supplemental doses.",
+    "evidence_source": "NIH Office of Dietary Supplements fact sheets",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Vitamin K",
+    "aliases": [
+      "Vitamin K2",
+      "Menaquinone",
+      "Vitamin K1",
+      "Phylloquinone"
+    ],
+    "category": "vitamin_mineral",
+    "concern_summary": "Essential nutrient or well-studied supplement ingredient with an established safety profile at typical supplemental doses.",
+    "evidence_source": "NIH Office of Dietary Supplements fact sheets",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Vitamin B12",
+    "aliases": [
+      "Cobalamin",
+      "Methylcobalamin",
+      "Cyanocobalamin"
+    ],
+    "category": "vitamin_mineral",
+    "concern_summary": "Essential nutrient or well-studied supplement ingredient with an established safety profile at typical supplemental doses.",
+    "evidence_source": "NIH Office of Dietary Supplements fact sheets",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Vitamin B6",
+    "aliases": [
+      "Pyridoxine",
+      "Pyridoxal-5-Phosphate"
+    ],
+    "category": "vitamin_mineral",
+    "concern_summary": "Essential nutrient or well-studied supplement ingredient with an established safety profile at typical supplemental doses.",
+    "evidence_source": "NIH Office of Dietary Supplements fact sheets",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Folate",
+    "aliases": [
+      "Vitamin B9",
+      "Folic Acid",
+      "Methylfolate"
+    ],
+    "category": "vitamin_mineral",
+    "concern_summary": "Essential nutrient or well-studied supplement ingredient with an established safety profile at typical supplemental doses.",
+    "evidence_source": "NIH Office of Dietary Supplements fact sheets",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Thiamine",
+    "aliases": [
+      "Vitamin B1"
+    ],
+    "category": "vitamin_mineral",
+    "concern_summary": "Essential nutrient or well-studied supplement ingredient with an established safety profile at typical supplemental doses.",
+    "evidence_source": "NIH Office of Dietary Supplements fact sheets",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Riboflavin",
+    "aliases": [
+      "Vitamin B2"
+    ],
+    "category": "vitamin_mineral",
+    "concern_summary": "Essential nutrient or well-studied supplement ingredient with an established safety profile at typical supplemental doses.",
+    "evidence_source": "NIH Office of Dietary Supplements fact sheets",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Niacin",
+    "aliases": [
+      "Vitamin B3",
+      "Nicotinamide"
+    ],
+    "category": "vitamin_mineral",
+    "concern_summary": "Essential nutrient or well-studied supplement ingredient with an established safety profile at typical supplemental doses.",
+    "evidence_source": "NIH Office of Dietary Supplements fact sheets",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Biotin",
+    "aliases": [
+      "Vitamin B7"
+    ],
+    "category": "vitamin_mineral",
+    "concern_summary": "Essential nutrient or well-studied supplement ingredient with an established safety profile at typical supplemental doses.",
+    "evidence_source": "NIH Office of Dietary Supplements fact sheets",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Pantothenic Acid",
+    "aliases": [
+      "Vitamin B5"
+    ],
+    "category": "vitamin_mineral",
+    "concern_summary": "Essential nutrient or well-studied supplement ingredient with an established safety profile at typical supplemental doses.",
+    "evidence_source": "NIH Office of Dietary Supplements fact sheets",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Calcium",
+    "aliases": [
+      "Calcium Carbonate",
+      "Calcium Citrate"
+    ],
+    "category": "vitamin_mineral",
+    "concern_summary": "Essential nutrient or well-studied supplement ingredient with an established safety profile at typical supplemental doses.",
+    "evidence_source": "NIH Office of Dietary Supplements fact sheets",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Magnesium",
+    "aliases": [
+      "Magnesium Glycinate",
+      "Magnesium Citrate",
+      "Magnesium Oxide"
+    ],
+    "category": "vitamin_mineral",
+    "concern_summary": "Essential nutrient or well-studied supplement ingredient with an established safety profile at typical supplemental doses.",
+    "evidence_source": "NIH Office of Dietary Supplements fact sheets",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Zinc",
+    "aliases": [
+      "Zinc Gluconate",
+      "Zinc Picolinate"
+    ],
+    "category": "vitamin_mineral",
+    "concern_summary": "Essential nutrient or well-studied supplement ingredient with an established safety profile at typical supplemental doses.",
+    "evidence_source": "NIH Office of Dietary Supplements fact sheets",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Iron",
+    "aliases": [
+      "Ferrous Sulfate",
+      "Iron Bisglycinate"
+    ],
+    "category": "vitamin_mineral",
+    "concern_summary": "Essential nutrient or well-studied supplement ingredient with an established safety profile at typical supplemental doses.",
+    "evidence_source": "NIH Office of Dietary Supplements fact sheets",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Potassium",
+    "aliases": [
+      "Potassium Chloride",
+      "Potassium Citrate"
+    ],
+    "category": "vitamin_mineral",
+    "concern_summary": "Essential nutrient or well-studied supplement ingredient with an established safety profile at typical supplemental doses.",
+    "evidence_source": "NIH Office of Dietary Supplements fact sheets",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Selenium",
+    "aliases": [
+      "Selenomethionine"
+    ],
+    "category": "vitamin_mineral",
+    "concern_summary": "Essential nutrient or well-studied supplement ingredient with an established safety profile at typical supplemental doses.",
+    "evidence_source": "NIH Office of Dietary Supplements fact sheets",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Iodine",
+    "aliases": [
+      "Potassium Iodide"
+    ],
+    "category": "vitamin_mineral",
+    "concern_summary": "Essential nutrient or well-studied supplement ingredient with an established safety profile at typical supplemental doses.",
+    "evidence_source": "NIH Office of Dietary Supplements fact sheets",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Omega-3 Fish Oil",
+    "aliases": [
+      "EPA",
+      "DHA",
+      "Fish Oil"
+    ],
+    "category": "vitamin_mineral",
+    "concern_summary": "Essential nutrient or well-studied supplement ingredient with an established safety profile at typical supplemental doses.",
+    "evidence_source": "NIH Office of Dietary Supplements fact sheets",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Probiotic Cultures",
+    "aliases": [
+      "Lactobacillus",
+      "Bifidobacterium"
+    ],
+    "category": "vitamin_mineral",
+    "concern_summary": "Essential nutrient or well-studied supplement ingredient with an established safety profile at typical supplemental doses.",
+    "evidence_source": "NIH Office of Dietary Supplements fact sheets",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Collagen Peptides",
+    "aliases": [
+      "Hydrolyzed Collagen"
+    ],
+    "category": "vitamin_mineral",
+    "concern_summary": "Essential nutrient or well-studied supplement ingredient with an established safety profile at typical supplemental doses.",
+    "evidence_source": "NIH Office of Dietary Supplements fact sheets",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Whey Protein",
+    "aliases": [
+      "Whey Protein Isolate",
+      "Whey Protein Concentrate"
+    ],
+    "category": "vitamin_mineral",
+    "concern_summary": "Essential nutrient or well-studied supplement ingredient with an established safety profile at typical supplemental doses.",
+    "evidence_source": "NIH Office of Dietary Supplements fact sheets",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Plant Protein",
+    "aliases": [
+      "Pea Protein",
+      "Brown Rice Protein"
+    ],
+    "category": "vitamin_mineral",
+    "concern_summary": "Essential nutrient or well-studied supplement ingredient with an established safety profile at typical supplemental doses.",
+    "evidence_source": "NIH Office of Dietary Supplements fact sheets",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Creatine Monohydrate",
+    "aliases": [
+      "Creatine"
+    ],
+    "category": "vitamin_mineral",
+    "concern_summary": "Essential nutrient or well-studied supplement ingredient with an established safety profile at typical supplemental doses.",
+    "evidence_source": "NIH Office of Dietary Supplements fact sheets",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Coenzyme Q10",
+    "aliases": [
+      "CoQ10",
+      "Ubiquinone"
+    ],
+    "category": "vitamin_mineral",
+    "concern_summary": "Essential nutrient or well-studied supplement ingredient with an established safety profile at typical supplemental doses.",
+    "evidence_source": "NIH Office of Dietary Supplements fact sheets",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Melatonin",
+    "aliases": [],
+    "category": "vitamin_mineral",
+    "concern_summary": "Essential nutrient or well-studied supplement ingredient with an established safety profile at typical supplemental doses.",
+    "evidence_source": "NIH Office of Dietary Supplements fact sheets",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Magnesium Glycinate",
+    "aliases": [],
+    "category": "vitamin_mineral",
+    "concern_summary": "Essential nutrient or well-studied supplement ingredient with an established safety profile at typical supplemental doses.",
+    "evidence_source": "NIH Office of Dietary Supplements fact sheets",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "L-Theanine",
+    "aliases": [],
+    "category": "vitamin_mineral",
+    "concern_summary": "Essential nutrient or well-studied supplement ingredient with an established safety profile at typical supplemental doses.",
+    "evidence_source": "NIH Office of Dietary Supplements fact sheets",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Turmeric Extract",
+    "aliases": [
+      "Curcumin"
+    ],
+    "category": "vitamin_mineral",
+    "concern_summary": "Essential nutrient or well-studied supplement ingredient with an established safety profile at typical supplemental doses.",
+    "evidence_source": "NIH Office of Dietary Supplements fact sheets",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Basil",
+    "aliases": [],
+    "category": "herb_spice",
+    "concern_summary": "Culinary herb or spice with a long history of food use and an established safety profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Oregano",
+    "aliases": [],
+    "category": "herb_spice",
+    "concern_summary": "Culinary herb or spice with a long history of food use and an established safety profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Thyme",
+    "aliases": [],
+    "category": "herb_spice",
+    "concern_summary": "Culinary herb or spice with a long history of food use and an established safety profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Rosemary",
+    "aliases": [],
+    "category": "herb_spice",
+    "concern_summary": "Culinary herb or spice with a long history of food use and an established safety profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Sage",
+    "aliases": [],
+    "category": "herb_spice",
+    "concern_summary": "Culinary herb or spice with a long history of food use and an established safety profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Cinnamon",
+    "aliases": [],
+    "category": "herb_spice",
+    "concern_summary": "Culinary herb or spice with a long history of food use and an established safety profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Turmeric",
+    "aliases": [],
+    "category": "herb_spice",
+    "concern_summary": "Culinary herb or spice with a long history of food use and an established safety profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Ginger",
+    "aliases": [],
+    "category": "herb_spice",
+    "concern_summary": "Culinary herb or spice with a long history of food use and an established safety profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Black Pepper",
+    "aliases": [],
+    "category": "herb_spice",
+    "concern_summary": "Culinary herb or spice with a long history of food use and an established safety profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Paprika",
+    "aliases": [],
+    "category": "herb_spice",
+    "concern_summary": "Culinary herb or spice with a long history of food use and an established safety profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Cumin",
+    "aliases": [],
+    "category": "herb_spice",
+    "concern_summary": "Culinary herb or spice with a long history of food use and an established safety profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Coriander",
+    "aliases": [],
+    "category": "herb_spice",
+    "concern_summary": "Culinary herb or spice with a long history of food use and an established safety profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Cayenne Pepper",
+    "aliases": [],
+    "category": "herb_spice",
+    "concern_summary": "Culinary herb or spice with a long history of food use and an established safety profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Nutmeg",
+    "aliases": [],
+    "category": "herb_spice",
+    "concern_summary": "Culinary herb or spice with a long history of food use and an established safety profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Clove",
+    "aliases": [],
+    "category": "herb_spice",
+    "concern_summary": "Culinary herb or spice with a long history of food use and an established safety profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Cardamom",
+    "aliases": [],
+    "category": "herb_spice",
+    "concern_summary": "Culinary herb or spice with a long history of food use and an established safety profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Mint",
+    "aliases": [],
+    "category": "herb_spice",
+    "concern_summary": "Culinary herb or spice with a long history of food use and an established safety profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Parsley",
+    "aliases": [],
+    "category": "herb_spice",
+    "concern_summary": "Culinary herb or spice with a long history of food use and an established safety profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Dill",
+    "aliases": [],
+    "category": "herb_spice",
+    "concern_summary": "Culinary herb or spice with a long history of food use and an established safety profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Chili Powder",
+    "aliases": [],
+    "category": "herb_spice",
+    "concern_summary": "Culinary herb or spice with a long history of food use and an established safety profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Bay Leaf",
+    "aliases": [],
+    "category": "herb_spice",
+    "concern_summary": "Culinary herb or spice with a long history of food use and an established safety profile.",
+    "evidence_source": "USDA FoodData Central",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Hyaluronic Acid",
+    "aliases": [],
+    "category": "skincare",
+    "concern_summary": "Humectant that draws moisture into the skin; well tolerated by nearly all skin types with a strong safety record.",
+    "evidence_source": "CIR cosmetic ingredient review",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Niacinamide",
+    "aliases": [
+      "Vitamin B3 (topical)"
+    ],
+    "category": "skincare",
+    "concern_summary": "Well-studied topical ingredient for barrier support and tone; generally well tolerated across skin types.",
+    "evidence_source": "CIR cosmetic ingredient review",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Glycerin",
+    "aliases": [],
+    "category": "skincare",
+    "concern_summary": "Common humectant that draws moisture into skin; one of the best-studied and most broadly tolerated skincare ingredients.",
+    "evidence_source": "CIR cosmetic ingredient review",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Retinol",
+    "aliases": [
+      "Vitamin A (topical)"
+    ],
+    "category": "skincare",
+    "concern_summary": "Well-studied anti-aging active. Effective but can cause irritation, dryness, and sun sensitivity, especially at higher concentrations or when starting use.",
+    "evidence_source": "CIR cosmetic ingredient review",
+    "confidence": "moderate",
+    "default_tier": "watch"
+  },
+  {
+    "name": "Salicylic Acid",
+    "aliases": [
+      "BHA (topical)"
+    ],
+    "category": "skincare",
+    "concern_summary": "Beta-hydroxy acid used for exfoliation and acne treatment. Effective but can cause dryness or irritation, especially at higher concentrations.",
+    "evidence_source": "FDA OTC acne monograph",
+    "confidence": "moderate",
+    "default_tier": "watch"
+  },
+  {
+    "name": "Glycolic Acid",
+    "aliases": [
+      "AHA (topical)"
+    ],
+    "category": "skincare",
+    "concern_summary": "Alpha-hydroxy acid used for exfoliation. Increases sun sensitivity and can irritate sensitive skin.",
+    "evidence_source": "FDA AHA safety guidance",
+    "confidence": "moderate",
+    "default_tier": "watch"
+  },
+  {
+    "name": "Benzoyl Peroxide",
+    "aliases": [],
+    "category": "skincare",
+    "concern_summary": "Effective acne treatment that can bleach fabric and cause dryness or irritation at higher concentrations.",
+    "evidence_source": "FDA OTC acne monograph",
+    "confidence": "moderate",
+    "default_tier": "watch"
+  },
+  {
+    "name": "Zinc Oxide",
+    "aliases": [],
+    "category": "skincare",
+    "concern_summary": "Mineral sunscreen active with a strong long-term safety record and broad-spectrum UV protection.",
+    "evidence_source": "FDA sunscreen monograph",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Titanium Dioxide (topical sunscreen)",
+    "aliases": [],
+    "category": "skincare",
+    "concern_summary": "Mineral sunscreen active considered safe and effective for topical use; the food-additive form (inhalable powder) carries separate concerns.",
+    "evidence_source": "FDA sunscreen monograph",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Ceramides",
+    "aliases": [],
+    "category": "skincare",
+    "concern_summary": "Lipids naturally found in skin that help support the skin barrier; well tolerated and broadly beneficial.",
+    "evidence_source": "CIR cosmetic ingredient review",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Squalane",
+    "aliases": [],
+    "category": "skincare",
+    "concern_summary": "Lightweight emollient derived from olives or sugarcane; well tolerated across skin types.",
+    "evidence_source": "CIR cosmetic ingredient review",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Panthenol",
+    "aliases": [
+      "Pro-Vitamin B5"
+    ],
+    "category": "skincare",
+    "concern_summary": "Soothing, moisturizing ingredient with a strong safety record.",
+    "evidence_source": "CIR cosmetic ingredient review",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Aloe Vera",
+    "aliases": [],
+    "category": "skincare",
+    "concern_summary": "Soothing plant-derived ingredient with a long history of topical use; well tolerated by most skin types.",
+    "evidence_source": "CIR cosmetic ingredient review",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Shea Butter",
+    "aliases": [],
+    "category": "skincare",
+    "concern_summary": "Natural emollient with a strong safety record; may be comedogenic for acne-prone skin.",
+    "evidence_source": "CIR cosmetic ingredient review",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Jojoba Oil",
+    "aliases": [],
+    "category": "skincare",
+    "concern_summary": "Plant-derived oil chemically similar to skin’s natural sebum; well tolerated by most skin types.",
+    "evidence_source": "CIR cosmetic ingredient review",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Witch Hazel",
+    "aliases": [],
+    "category": "skincare",
+    "concern_summary": "Plant-derived astringent; generally well tolerated, though the alcohol content in some formulations can be drying.",
+    "evidence_source": "CIR cosmetic ingredient review",
+    "confidence": "moderate",
+    "default_tier": "watch"
+  },
+  {
+    "name": "Vitamin C (topical)",
+    "aliases": [
+      "L-Ascorbic Acid (topical)"
+    ],
+    "category": "skincare",
+    "concern_summary": "Antioxidant active used for brightening; effective but can be unstable and occasionally irritating at high concentrations.",
+    "evidence_source": "CIR cosmetic ingredient review",
+    "confidence": "moderate",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Azelaic Acid",
+    "aliases": [],
+    "category": "skincare",
+    "concern_summary": "Well-tolerated active for redness and acne; one of the gentler options among exfoliating/brightening actives.",
+    "evidence_source": "FDA rosacea treatment approval",
+    "confidence": "high",
+    "default_tier": "clean"
+  },
+  {
+    "name": "Coal Tar",
+    "aliases": [],
+    "category": "skincare",
+    "concern_summary": "Used in some dandruff and psoriasis treatments; classified by IARC as a human carcinogen at high/occupational exposure, though topical medicinal use at approved concentrations is regulated separately.",
+    "evidence_source": "IARC coal tar classification",
+    "confidence": "moderate",
+    "default_tier": "watch"
+  },
+  {
+    "name": "Triclosan",
+    "aliases": [],
+    "category": "skincare",
+    "concern_summary": "Antibacterial agent once common in soaps; the FDA banned it from over-the-counter antiseptic washes in 2016 over insufficient safety data and antibiotic-resistance concerns.",
+    "evidence_source": "FDA antibacterial soap rule (2016)",
+    "confidence": "moderate",
+    "default_tier": "watch"
+  }
+]

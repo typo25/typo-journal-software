@@ -1,33 +1,37 @@
 {
-  "name": "tradingview-bot",
+  "name": "typo-journal-software",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
+  "main": "expo-router/entry",
   "dependencies": {
-    "@types/better-sqlite3": "^7.6.13",
-    "@types/node": "^25.6.0",
-    "@types/react": "^19.2.14",
-    "autoprefixer": "^10.5.0",
-    "better-sqlite3": "^12.9.0",
-    "next": "^14.2.35",
-    "postcss": "^8.5.9",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1",
-    "recharts": "^3.8.1",
-    "tailwindcss": "^3.4.19",
-    "typescript": "^5.9.3"
+    "@expo-google-fonts/fraunces": "^0.4.1",
+    "@expo-google-fonts/ibm-plex-sans": "^0.4.1",
+    "@expo/vector-icons": "^15.1.1",
+    "@react-native-async-storage/async-storage": "^3.1.1",
+    "expo": "~57.0.4",
+    "expo-camera": "^57.0.1",
+    "expo-constants": "^57.0.3",
+    "expo-font": "^57.0.0",
+    "expo-image-picker": "^57.0.2",
+    "expo-linking": "^57.0.2",
+    "expo-router": "^57.0.4",
+    "expo-splash-screen": "^57.0.2",
+    "expo-sqlite": "^57.0.0",
+    "expo-status-bar": "~57.0.0",
+    "react": "19.2.3",
+    "react-native": "0.86.0",
+    "react-native-safe-area-context": "^5.8.0",
+    "react-native-screens": "^4.26.0",
+    "react-native-svg": "^15.15.5"
   },
   "devDependencies": {
-    "@types/react-dom": "^19.2.3"
-  }
+    "@types/react": "~19.2.2",
+    "typescript": "~6.0.3"
+  },
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web"
+  },
+  "private": true
 }

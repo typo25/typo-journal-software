@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "Ingredient IQ",
+    "slug": "ingredient-iq",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "ingredientiq",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#12130F",
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Ingredient IQ uses the camera to scan food, supplement, and personal care labels."
+        }
+      ]
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Ingredient IQ uses the camera to scan product labels."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#12130F",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "permissions": ["CAMERA"]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}

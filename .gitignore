@@ -1,31 +1,43 @@
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
 # dependencies
-/node_modules
+node_modules/
 
-# Next.js
-/.next/
-/out/
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
 
-# production
-/build
+# Native
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
 
-# database — don't share your personal trade data
-data/journal.db
+# Metro
+.metro-health-check*
 
-# Claude config
-.claude/
-.mcp.json
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
 
-# TS build info
-tsconfig.tsbuildinfo
-
-# uploads
-/public/uploads/*
-!/public/uploads/.gitkeep
-
-# env
-.env*
-!.env.example
-
-# misc
+# macOS
 .DS_Store
 *.pem
+
+# local env files
+.env
+.env*.local
+!.env.example
+
+# typescript
+*.tsbuildinfo
+
+# generated native folders
+/ios
+/android
